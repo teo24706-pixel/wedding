@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="820" viewBox="0 0 720 820">
+  <rect width="100%" height="100%" fill="#fff"/>
+  <rect x="18" y="18" width="684" height="574" rx="6" ry="6" fill="#0b0b0b"/>
+  <rect x="36" y="36" width="652" height="516" rx="4" ry="4" fill="#cfcfcf"/>
+  <rect x="86" y="590" width="548" height="140" fill="#fff"/>
+  <text x="180" y="660" font-family="Georgia, serif" font-size="34" fill="#111">PHOTO</text>
+</svg>
